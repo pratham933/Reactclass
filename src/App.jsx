@@ -147,43 +147,92 @@
 
 // export default App;
 
-function Student(props){
-  return(
-    <>
-        <h1>Student Name :- {props.name}</h1>
-    </>
-  )
-}
+// function Student(props){
+//   return(
+//     <>
+//         <h1>Student Name :- {props.name}</h1>
+//     </>
+//   )
+// }
 
-function Profile(props){
-  return(
-    <>
-      <Student 
-        name = {props.name}
-      />
-    </>
-  )
-}
+// function Profile(props){
+//   return(
+//     <>
+//       <Student 
+//         name = {props.name}
+//       />
+//     </>
+//   )
+// }
 
-function Navbar(props){
-  return(
-    <>
-      <Profile 
-        name = {props.name}
-      />
-    </>
-  )
-}
+// function Navbar(props){
+//   return(
+//     <>
+//       <Profile 
+//         name = {props.name}
+//       />
+//     </>
+//   )
+// }
+
+// function App(){
+//   let name = "Priyanshu";
+
+//   return(
+//     <>
+//       <Navbar name={name}
+//      />
+//      </>
+//   )
+// }
+
+// export default App;
+
+// student card :- Name , age , course 
+
+// Product card :- Name , price , sell
+
+import Button  from "./components/Button/Button";
+import Card from "./components/Card/Card";
 
 function App(){
-  let name = "Priyanshu";
+    return(
+        <>
+            <h1 className="text-primary">Hello All</h1>
 
-  return(
-    <>
-      <Navbar name={name}
-     />
-     </>
-  )
+            <Button 
+                text = "Login"
+                type = "priyanshu"
+            />
+            <Button 
+                text = "Register"
+                type = "success"
+            />
+            <Button 
+                text = "Register"   
+            />
+            <Button 
+                text = "Delete"
+                type = "danger"
+            />
+
+            <Card 
+                title= "JavaScipt"
+                descripation="Master JS Concepts."
+                price= "899/-"
+            />
+            <Card 
+                title= "Typescipt"
+                descripation="Master typescript Concepts."
+                price= "599/-"
+            />
+            <Card 
+                title= "Java"
+                descripation="Master Java Concepts."
+                price= "699/-"
+            />
+        </>
+    )
 }
 
 export default App;

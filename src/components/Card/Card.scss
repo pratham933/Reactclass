@@ -1,0 +1,38 @@
+.card{
+    width: 280px;
+    margin: 10px 20px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: white;
+    box-shadow:  0 4px 15px red;
+
+    h2{
+        font-size: 22px;
+        margin-bottom: 10px;
+        color: rgb(255, 0, 0);
+    }
+
+    p{
+        color: red;
+        line-height: 1.5;
+    }
+
+    h3{
+        font-size: 20px;
+        margin: 15px 0px;
+    }
+
+    &-btn {
+        width: 100px;
+        padding: 10px;
+        border: none;
+        border-radius: 6px;
+        background-color: aqua;
+        color: white;
+        cursor: pointer;
+
+        &:hover{
+            background-color: blue;
+        }
+    }
+}
